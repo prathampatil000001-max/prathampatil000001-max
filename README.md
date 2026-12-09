@@ -87,6 +87,15 @@ LEARN  →  BUILD  →  COMMIT  →  PUSH  →  IMPROVE  →  REPEAT
 </p><h3 align="center">My Contribution Graph</h3>
 
 
+<h2 align="center">💚 My GitHub Contributions</h2>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prathampatil000001&bg_color=0d1117&color=00ff88&line=00ff88&point=ffffff&area=true&hide_border=true" width="100%" />
+</p>
+
+
+
+
 ## 🌟 Quote
 
 > *"Code. Learn. Build. Repeat."* 🚀
